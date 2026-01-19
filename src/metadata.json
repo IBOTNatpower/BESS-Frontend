@@ -1,0 +1,7 @@
+{
+  "name": "PortOptima - AI Marine Energy System",
+  "description": "A next-generation Marine Port Energy Management System (EMS) featuring real-time simulation, renewable energy optimization, and AI-driven insights powered by Gemini.",
+  "requestFramePermissions": [
+    "display-capture"
+  ]
+}

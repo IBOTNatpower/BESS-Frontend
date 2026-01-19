@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet CSS */
+@import 'leaflet/dist/leaflet.css';
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Subtle Range Slider for Recharts Brush - muted, non-distracting */
+.recharts-brush-traveller {
+  cursor: ew-resize;
+}
+
+.recharts-brush-traveller rect {
+  fill: #475569 !important;
+  stroke: #334155 !important;
+  stroke-width: 1px !important;
+  rx: 4px !important;
+  ry: 4px !important;
+}
+
+.recharts-brush-slide {
+  fill: #475569 !important;
+  fill-opacity: 0.15 !important;
+}
+
+.recharts-brush .recharts-brush-texts {
+  display: none;
+}
